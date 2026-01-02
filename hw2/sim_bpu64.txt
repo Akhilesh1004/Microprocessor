@@ -1,0 +1,36 @@
+coremark initializing ... executing, wait about 10 seconds ...
+
+2K performance run parameters for coremark.
+CoreMark Size    : 666
+Total ticks      : 47338
+Total time (secs): 0.047338
+Iterations/Sec   : 105.623389
+Iterations       : 5
+Compiler version : GCC15.1.0
+Compiler flags   : -Wall -O3 -I../elibc -fno-builtin -march=rv32ima_zicsr_zifencei -mabi=ilp32 -mstrict-align -fno-inline-small-functions -DITERATIONS=5 -DUSE_CLOCK=1
+Memory location  : HEAP
+seedcrc          : 0x0000e9f5
+[0]crclist       : 0x0000e714
+[0]crcmatrix     : 0x00001fd7
+[0]crcstate      : 0x00008e3a
+[0]crcfinal      : 0x0000f24c
+Correct operation validated. See README.md for run and reporting rules.
+CoreMark 1.0 : 105.623389 / GCC15.1.0 -Wall -O3 -I../elibc -fno-builtin -march=rv32ima_zicsr_zifencei -mabi=ilp32 -mstrict-align -fno-inline-small-functions -DITERATIONS=5 -DUSE_CLOCK=1 / HEAP
+-----------------------------------------------------------------------
+Program exit with a status code 0
+Press <reset> on the FPGA board to reboot the cpu ...
+
+␃
+
+[profiler] Analyze the branch statistics of CoreMark
+[profiler] conditional branches: total=213613, taken=125675 (58.83%)
+           predictor coverage=195601 (91.57%), cold-miss=18012
+           hits=177192, misses=18409, hit_rate=90.59%, miss_rate=9.41%
+           predicted taken=123722 (63.25%), predicted not taken=71879 (36.75%)
+[profiler] jal branches: total=32187, taken=32187 (100.00%)
+           predictor coverage=27497 (85.43%), cold-miss=4690
+           hits=27497, misses=0, hit_rate=100.00%, miss_rate=0.00%
+           predicted taken=27497 (100.00%), predicted not taken=0 (0.00%)
+[profiler] ------------------------------------
+
+Simulation finished.

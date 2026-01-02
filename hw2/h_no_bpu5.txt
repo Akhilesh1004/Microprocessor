@@ -1,0 +1,28 @@
+=======================================================================
+Copyright (c) 2019-2025, EISL@NYCU, Hsinchu, Taiwan.
+The Aquila SoC is ready.
+Waiting for an ELF file to be sent from the UART ...
+
+Program entry point at 0x3314, size = 0x9C0C.
+-----------------------------------------------------------------------
+coremark initializing ... executing, wait about 10 seconds ...
+
+2K performance run parameters for coremark.
+CoreMark Size    : 666
+Total ticks      : 52852
+Total time (secs): 0.052852
+Iterations/Sec   : 94.603799
+Iterations       : 5
+Compiler version : GCC15.1.0
+Compiler flags   : -Wall -O3 -I../elibc -fno-builtin -march=rv32ima_zicsr_zifencei -mabi=ilp32 -mstrict-align -fno-inline-small-functions -DITERATIONS=5 -DUSE_CLOCK=1
+Memory location  : HEAP
+seedcrc          : 0x0000e9f5
+[0]crclist       : 0x0000e714
+[0]crcmatrix     : 0x00001fd7
+[0]crcstate      : 0x00008e3a
+[0]crcfinal      : 0x0000f24c
+Correct operation validated. See README.md for run and reporting rules.
+CoreMark 1.0 : 94.603799 / GCC15.1.0 -Wall -O3 -I../elibc -fno-builtin -march=rv32ima_zicsr_zifencei -mabi=ilp32 -mstrict-align -fno-inline-small-functions -DITERATIONS=5 -DUSE_CLOCK=1 / HEAP
+-----------------------------------------------------------------------
+Program exit with a status code 0
+Press <reset> on the FPGA board to reboot the cpu ...

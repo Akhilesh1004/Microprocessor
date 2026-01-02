@@ -1,0 +1,13 @@
+# profile_symbols.txt
+# Format: <start_addr_hex> <end_addr_hex> <symbol_name>
+# Lines starting with # are comments and ignored.
+# Example for CoreMark (addresses are illustrative):
+# 00010000 00010FFF coremark_main
+# 00011000 000117FF core_state_transition
+# 00011800 00011FFF core_list_insert
+# 00012000 00012FFF core_bench_state
+# 00013000 00013FFF core_bench_matrix
+
+# TODO: Replace the following with real ranges from your CoreMark ELF symbol table
+00000000 FFFFFFFF unknown
+

@@ -1,0 +1,22 @@
+-----------------------------------------------------------------------
+coremark initializing ... executing, wait about 10 seconds ...
+
+2K performance run parameters for coremark.
+CoreMark Size    : 666
+Total ticks      : 19023053
+Total time (secs): 19.023053
+Iterations/Sec   : 105.135595
+Iterations       : 2000
+Compiler version : GCC15.1.0
+Compiler flags   : -Wall -O3 -I../elibc -fno-builtin -march=rv32ima_zicsr_zifencei -mabi=ilp32 -mstrict-align -fno-inline-small-functions -DITERATIONS=0 -DUSE_CLOCK=1
+Memory location  : HEAP
+seedcrc          : 0x0000e9f5
+[0]crclist       : 0x0000e714
+[0]crcmatrix     : 0x00001fd7
+[0]crcstate      : 0x00008e3a
+[0]crcfinal      : 0x00004983
+Correct operation validated. See README.md for run and reporting rules.
+CoreMark 1.0 : 105.135595 / GCC15.1.0 -Wall -O3 -I../elibc -fno-builtin -march=rv32ima_zicsr_zifencei -mabi=ilp32 -mstrict-align -fno-inline-small-functions -DITERATIONS=0 -DUSE_CLOCK=1 / HEAP
+-----------------------------------------------------------------------
+Program exit with a status code 0
+Press <reset> on the FPGA board to reboot the cpu ...

@@ -1,0 +1,206 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Fifo 4-way 29688 msec
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_req_cnt = 62422110 
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_hit_cnt = 49929416 
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_miss_cnt = 12492694
+ (* mark_debug = "true" *) wire [63:0] dbg_dcache_rd_hit_cnt = 28145120 
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_rd_miss_cnt = 8127163
+ (* mark_debug = "true" *) wire [63:0] dbg_dcache_wr_hit_cnt = 21784296 
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_wr_miss_cnt = 4365531 
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_active_cycles = 717970880
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_miss_latency_sum = 655543589
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_miss_latency_max = 70
+
+ Fifo 8-way 29688 msec
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_req_cnt   = 62422110
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_hit_cnt   = 49929391
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_miss_cnt  = 12492719
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_rd_hit_cnt   = 28145095
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_rd_miss_cnt  = 8127188
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_wr_hit_cnt   = 21784296
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_wr_miss_cnt  = 4365531
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_active_cycles    = 717966240
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_miss_latency_sum = 655538981
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_miss_latency_max = 70
+
+
+Fifo 2-way 29689 msec
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_req_cnt = 62422110 
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_hit_cnt = 49929376 
+\(* mark_debug = "true" *) wire [63:0] dbg_dcache_miss_cnt = 12492734
+ (* mark_debug = "true" *) wire [63:0] dbg_dcache_rd_hit_cnt = 28145087 
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_rd_miss_cnt = 8127196 
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_wr_hit_cnt = 21784289 
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_wr_miss_cnt = 4365538 
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_active_cycles = 718008778
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_miss_latency_sum = 655581422
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_miss_latency_max = 70
+
+
+PLRU 4-way 29689 msec
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_req_cnt = 62422110 
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_hit_cnt = 49929372 
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_miss_cnt = 12492738
+ (* mark_debug = "true" *) wire [63:0] dbg_dcache_rd_hit_cnt = 28145076 
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_rd_miss_cnt = 8127207 
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_wr_hit_cnt = 21784296 
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_wr_miss_cnt = 4365531
+ (* mark_debug = "true" *) wire [63:0] dbg_dcache_active_cycles = 718008684
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_miss_latency_sum = 655581392 
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_miss_latency_max = 70
+
+PLRU 8-way 29689 msec
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_req_cnt = 62422110 
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_hit_cnt = 49929317
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_miss_cnt = 12492793
+ (* mark_debug = "true" *) wire [63:0] dbg_dcache_rd_hit_cnt = 28145021
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_rd_miss_cnt = 8127262 
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_wr_hit_cnt = 21784296 
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_wr_miss_cnt = 4365531
+ (* mark_debug = "true" *) wire [63:0] dbg_dcache_active_cycles = 718006294
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_miss_latency_sum = 655579034 
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_miss_latency_max = 76
+
+
+PLRU 2-way 29691 msec
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_req_cnt = 62422110 
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_hit_cnt = 49929512
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_miss_cnt = 12492598
+ (* mark_debug = "true" *) wire [63:0] dbg_dcache_rd_hit_cnt = 28145216
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_rd_miss_cnt = 8127067 
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_wr_hit_cnt = 21784296 
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_wr_miss_cnt = 4365531
+ (* mark_debug = "true" *) wire [63:0] dbg_dcache_active_cycles = 718119504
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_miss_latency_sum = 655692146 
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_miss_latency_max = 71
+
+
+
+Random 4-way 29014 msec
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_req_cnt = 62422110 
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_hit_cnt = 50545794
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_miss_cnt = 11876316
+ (* mark_debug = "true" *) wire [63:0] dbg_dcache_rd_hit_cnt = 28456484
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_rd_miss_cnt = 7815799
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_wr_hit_cnt = 22089310
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_wr_miss_cnt = 4060517
+ (* mark_debug = "true" *) wire [63:0] dbg_dcache_active_cycles = 684264257
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_miss_latency_sum = 62183966
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_miss_latency_max = 70
+
+
+Random 2-way 29042 msec
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_req_cnt = 62422110 
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_hit_cnt = 50521817
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_miss_cnt = 11900293
+ (* mark_debug = "true" *) wire [63:0] dbg_dcache_rd_hit_cnt = 28500240
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_rd_miss_cnt = 7772043
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_wr_hit_cnt = 22021577
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_wr_miss_cnt = 4128250
+ (* mark_debug = "true" *) wire [63:0] dbg_dcache_active_cycles = 685687624
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_miss_latency_sum = 623260269
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_miss_latency_max = 71
+
+
+Random 8-way 28916 msec
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_req_cnt = 62422110 
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_hit_cnt = 50636096
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_miss_cnt = 11786014
+ (* mark_debug = "true" *) wire [63:0] dbg_dcache_rd_hit_cnt = 28514080
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_rd_miss_cnt = 7758203
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_wr_hit_cnt = 22122016
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_wr_miss_cnt = 4027811
+ (* mark_debug = "true" *) wire [63:0] dbg_dcache_active_cycles = 679368154
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_miss_latency_sum = 616940895
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_miss_latency_max = 70
+
+
+SRRIP 4-way 29690msec
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_req_cnt = 62422110 
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_hit_cnt = 49929351
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_miss_cnt = 12492759
+ (* mark_debug = "true" *) wire [63:0] dbg_dcache_rd_hit_cnt = 28145055
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_rd_miss_cnt = 8127228
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_wr_hit_cnt = 21784296
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_wr_miss_cnt = 4365531
+ (* mark_debug = "true" *) wire [63:0] dbg_dcache_active_cycles = 718091773
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_miss_latency_sum = 655664482
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_miss_latency_max = 73
+
+
+
+SRRIP 2-way 29494msec
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_req_cnt = 62422110 
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_hit_cnt = 50114784
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_miss_cnt = 12307326
+ (* mark_debug = "true" *) wire [63:0] dbg_dcache_rd_hit_cnt = 28330493
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_rd_miss_cnt = 7941790
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_wr_hit_cnt = 21784291
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_wr_miss_cnt = 4365536
+ (* mark_debug = "true" *) wire [63:0] dbg_dcache_active_cycles = 708301021
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_miss_latency_sum = 645873665
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_miss_latency_max = 70
+
+
+SRRIP 8-way 29689msec
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_req_cnt = 62422110 
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_hit_cnt = 49929398
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_miss_cnt = 12492712
+ (* mark_debug = "true" *) wire [63:0] dbg_dcache_rd_hit_cnt = 28145103
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_rd_miss_cnt = 8127180
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_wr_hit_cnt = 21784295
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_wr_miss_cnt = 4365532
+ (* mark_debug = "true" *) wire [63:0] dbg_dcache_active_cycles = 718027505
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_miss_latency_sum = 655600245
+(* mark_debug = "true" *) wire [63:0] dbg_dcache_miss_latency_max = 77
+
+
+
+
+

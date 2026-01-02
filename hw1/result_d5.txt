@@ -1,0 +1,20 @@
+Aquila_SoC/RISCV_CORE0/RuntimeProfiler/dbg_func0_total 329567
+Aquila_SoC/RISCV_CORE0/RuntimeProfiler/dbg_func0_mem 175200
+Aquila_SoC/RISCV_CORE0/RuntimeProfiler/dbg_func2_total 426980
+Aquila_SoC/RISCV_CORE0/RuntimeProfiler/dbg_func1_mem 122400
+Aquila_SoC/RISCV_CORE0/RuntimeProfiler/dbg_func2_mem 61640
+Aquila_SoC/RISCV_CORE0/RuntimeProfiler/dbg_func1_total 220370
+Aquila_SoC/RISCV_CORE0/RuntimeProfiler/dbg_func4_mem 5856
+Aquila_SoC/RISCV_CORE0/RuntimeProfiler/dbg_func3_mem 61640
+Aquila_SoC/RISCV_CORE0/RuntimeProfiler/dbg_func4_total 225790
+Aquila_SoC/RISCV_CORE0/RuntimeProfiler/dbg_func3_total 256540
+Aquila_SoC/RISCV_CORE0/RuntimeProfiler/dbg_total_cycles 6258889
+
+
+| Function | Total cycles | Memory cycles | Compute cycles | Memory ratio | Compute ratio | CPU ratio (of total) | name
+| -------- | ------------ | ------------- | -------------- | ------------ | ------------- | -------------------- | -------------------- 
+| func0    | 329,567      | 175,200       | 154,367        | **53.16%**   | 46.84%        | 5.27%                | core_list_find
+| func1    | 220,370      | 122,400       | 97,970         | **55.54%**   | 44.46%        | 3.52%                | core_list_reverse
+| func2    | 426,980      | 61,640        | 365,340        | **14.44%**   | 85.56%        | 6.82%                | matrix_mul_matrix_bitextract
+| func3    | 256,540      | 61,640        | 194,900        | **24.03%**   | 75.97%        | 4.10%                | matrix_mul_matrix
+| func4    | 225,790      | 5,856         | 219,934        | **2.59%**    | 97.41%        | 3.61%                | crcu8

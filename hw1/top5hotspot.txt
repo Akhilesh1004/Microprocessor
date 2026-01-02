@@ -1,0 +1,5 @@
+00001f10 0000004c T core_list_find
+00001f5c 00000024 T core_list_reverse
+000028b8 000000b4 T matrix_mul_matrix_bitextract
+00002818 000000a0 T matrix_mul_matrix
+00001adc 00000130 T crcu8
